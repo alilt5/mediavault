@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>MediaVault — Catalog & Rental Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>MediaVault Rental System</h1>
+    <div class="search-bar">
+      <input type="text" id="searchInput" placeholder="Search movies or albums..." onkeyup="renderMedia()">
+      <button class="btn-primary" onclick="processRentals()">Process Rental Queue</button>
+      <button onclick="resetDemo()">Reset</button>
+    </div>
+
+    <div class="status-box">
+      <strong>Queue:</strong> <span id="queueList">Empty</span> | 
+      <strong>Rented:</strong> <span id="rentedList">None</span>
+    </div>
+
+    <div id="catalogGrid" class="grid"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

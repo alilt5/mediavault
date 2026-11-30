@@ -1,0 +1,113 @@
+body {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  background-color: #e6ecf0;
+  color: #333333;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  width: 800px;
+  margin: 30px auto;
+  background-color: #ffffff;
+  border: 2px solid #b0c4de;
+  padding: 25px;
+}
+
+h1 {
+  background-color: #2b547e;
+  color: #ffffff;
+  padding: 15px;
+  margin-top: 0;
+  margin-bottom: 20px;
+  font-size: 24px;
+  text-align: center;
+}
+
+.search-bar {
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+input {
+  width: 55%;
+  padding: 8px;
+  font-size: 14px;
+  border: 1px solid #888888;
+}
+
+button {
+  padding: 8px 14px;
+  font-size: 14px;
+  border: 1px solid #666666;
+  background-color: #dddddd;
+  color: #000000;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #cccccc;
+}
+
+button:disabled {
+  color: #999999;
+  cursor: default;
+}
+
+.btn-primary {
+  background-color: #3b7a57;
+  color: #ffffff;
+  border: 1px solid #2a583e;
+}
+
+.btn-primary:hover {
+  background-color: #2e6145;
+}
+
+.status-box {
+  background-color: #fffbe6;
+  border: 1px dashed #c2a649;
+  padding: 10px;
+  margin-bottom: 20px;
+  font-size: 13px;
+}
+
+.grid {
+  text-align: center;
+}
+
+.card {
+  display: inline-block;
+  vertical-align: top;
+  width: 230px;
+  margin: 8px;
+  padding: 14px;
+  background-color: #f9f9f9;
+  border: 1px solid #bbbbbb;
+  text-align: left;
+}
+
+.card h3 {
+  margin-top: 8px;
+  margin-bottom: 6px;
+  font-size: 16px;
+  color: #2b547e;
+}
+
+.card p {
+  margin: 5px 0;
+  font-size: 13px;
+}
+
+.badge {
+  background-color: #2b547e;
+  color: #ffffff;
+  padding: 2px 6px;
+  font-size: 11px;
+  border-radius: 10px;
+}
+
+.copies {
+  color: #555555;
+  margin-bottom: 12px;
+}
